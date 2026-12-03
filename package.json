@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/secscan",
+  "name": "@zkz-william/secscan",
   "version": "0.1.0",
   "description": "secscan - Advanced developer tool",
   "main": "dist/index.js",
