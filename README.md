@@ -1,5 +1,7 @@
 # secscan
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/secscan` is released.
+
 **secscan - Advanced developer tool.**
 
 ## Description
@@ -15,9 +17,9 @@ secscan is a professional developer tool providing advanced functionality.
 ## Installation
 
 ```bash
-pip install secscan
+pip install "git+https://github.com/zkzWilliamzhou/secscan.git"
 # or
-npm install secscan
+npm installNone github:zkzWilliamzhou/secscan
 ```
 
 ## Usage
